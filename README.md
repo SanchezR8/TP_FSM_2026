@@ -48,3 +48,4 @@ El comportamiento del sistema se divide en 6 estados definidos según las condic
 * **5. VACIADO:**  
   Abre la válvula de desagüe (con la bomba apagada) para drenar el líquido. Permanece aquí mientras el nivel sea mayor a $0\%$. Cuando el tanque queda totalmente vacío ($0\%$), cierra la válvula y regresa a **ESPERA**.
 
+https://drive.google.com/drive/folders/10-pe3a192K1o0fsbmQOF8qchOlAt8qAy?usp=sharing
